@@ -15,3 +15,5 @@ The workflow for in class project 3. We made sure one component of the task is f
 ### Circuit Diagram
 <a href="http://tinypic.com?ref=2q1x83b" target="_blank"><img src="http://i65.tinypic.com/2q1x83b.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 This circuit diagram is how we connect our hardware component for our temperature sensor. We connected the temperature sensor onto the power sources and connected the Arduino to the power sources as well. 
+
+<a href="http://tinypic.com?ref=68vhc4" target="_blank"><img src="http://i68.tinypic.com/68vhc4.png" border="0" alt="Image and video hosting by TinyPic"></a>
