@@ -13,3 +13,4 @@ The approach and/or method we used to complete this task was to create each sens
 The workflow for in class project 3. We made sure one component of the task is fully complete before we move onto the next component of the task. We first started with putting the hardware of the temperature together by connecting the Arduino to a power sources than connecting the temperature sensor to the power sources along the Arduino connection. From there we began to code to activate the sensor. Once the sensor is active we transmit the data coming from the temperature sensor to thingspeak for real-time view. We repeated the process for all the sensor; barometer, light and dust to measure atmospheric pressure, dust, and light.
 
 ### Circuit Diagram
+![](E:\New folder\Picture1.jpg)
