@@ -23,3 +23,6 @@ This circuit diagram is how we connect our hardware component for our barometer 
 This circuit diagram is how we connect our hardware component for our Dust sensor to measure surrounding dust particle. We first connected our sensor to a power sources and to the Arduino.
 
 We connected the same thing for the light sensor however no diagram for the light sensor.
+
+### Parameter
+In our in class project coding we had to include the parameter thingspeak to allow us to transmit data from our sensor to thingspeak cloud, so we could have real time visualization of the data. We also included internet wifi parameter in our program to allow the connection of our data to be transmitted to thingspeak cloud services. The other parameter we had to include were the temperature, barometer, light and dust sensor to access the sensor.
