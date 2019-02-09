@@ -14,3 +14,4 @@ The workflow for in class project 3. We made sure one component of the task is f
 
 ### Circuit Diagram
 [<IMG]http://i65.tinypic.com/2q1x83b.jpg[/IMG]
+<a href="http://tinypic.com?ref=2q1x83b" target="_blank"><img src="http://i65.tinypic.com/2q1x83b.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
