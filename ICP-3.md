@@ -1,7 +1,7 @@
 # ICP 3 - Weather Station + Bonus
 
 [Video Link](https://www.youtube.com/watch?v=1En6tVrXtIQ&list=PLzEqQ3Qx_92L3Dcn86M6WZ48oEXtxhx5R&index=1)  
-[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-3/ICP_3/ICP_3.ino)
+[Source Code](https://github.com/Sang-Ly/ICP-3/blob/master/ICP%203%20%2B%20Bonus)
 
 ### Introduction
 Creating an in class project of a weather station using sensors to view a variety of climate changes. Such as, the temperature, atmospheric pressure, humidity, dust, light and ultra violet ray. With the provided sensor we are able to read and transmit data at real time to cloud by using ThingSpeak. 
