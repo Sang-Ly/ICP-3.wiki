@@ -26,3 +26,9 @@ We connected the same thing for the light sensor however no diagram for the ligh
 
 ### Parameter
 In our in class project coding we had to include the parameter thingspeak to allow us to transmit data from our sensor to thingspeak cloud, so we could have real time visualization of the data. We also included internet wifi parameter in our program to allow the connection of our data to be transmitted to thingspeak cloud services. The other parameter we had to include were the temperature, barometer, light and dust sensor to access the sensor.
+
+### Evaluation/Discussion 
+As a team, and credit to our teacher, we decided it was best to work on each component separately to make sure all the component is working as intended. We first started with the temperature sensor and made sure it read accurate data before we connected to the internet via wifi to transmit data to thingspeak. And we repeat the operation throughout each component. With this method we are allow to debug as we go rather than putting all the component together and trying to figure which bug is with which component.
+
+### Conclusion
+Conclusion for in class project 3. As a team we were able to complete the given task plus the bonus task. The given task were to build the temperature, barometer, light, and dust sensor and make them work while showing real time data. The bonus task were to allow all the component to run simultaneously which we were able to do.
